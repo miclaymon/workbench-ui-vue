@@ -1,0 +1,25 @@
+{
+  "name": "@workbench/vue",
+  "version": "0.1.0",
+  "description": "The Vue UI kit for Workbench apps \u2014 shell chrome, SplitView/section layout system, editor split-grid, floating UI (menus, palette, modals, lightbox, peek), and interaction composables, rendering the stores of @workbench/framework.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./styles/workbench.css": "./src/styles/workbench.css"
+  },
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "@mdi/js": ">=7",
+    "@workbench/framework": "^0.1.0",
+    "vue": "^3.5.0"
+  },
+  "keywords": [
+    "workbench",
+    "vue",
+    "ui"
+  ],
+  "license": "MIT"
+}
