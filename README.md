@@ -1,7 +1,7 @@
 # @workbench/vue
 
 The Vue UI kit for Workbench apps — the renderer counterpart of
-[`@workbench/framework`](https://github.com/miclaymon/files-workbench-framework).
+[`@workbench/framework`](https://github.com/miclaymon/workbench-framework).
 Components render the framework's reactive stores (view/section/status/modal
 registries, overlay services, the split-grid layout tree); the host app composes
 them and supplies app-specific content through those registries.

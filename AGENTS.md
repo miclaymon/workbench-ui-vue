@@ -3,7 +3,7 @@
 Instructions for AI coding agents (Claude Code, etc.) working in this repository.
 
 This package is the **Vue UI kit** of the Workbench family — the renderer
-counterpart of [`@workbench/framework`](https://github.com/miclaymon/files-workbench-framework),
+counterpart of [`@workbench/framework`](https://github.com/miclaymon/workbench-framework),
 extracted from the [Files Workbench](https://github.com/miclaymon/files-workbench)
 monolith (see that repo's `PLAN.md`). It is consumed there via a local install
 (`npm install ../../workbench-ui-vue` → a `file:` symlink). React and Solid kits
